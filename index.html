@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Mobile Developer Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="page nav">
+        <div class="nav-left">
+          <div class="avatar">
+            <img src="avatar.jpeg" alt="Sarah Diaa" />
+          </div>
+
+          <div>
+            <div class="nav-title">Sarah Diaa</div>
+            <div class="nav-subtitle">Mobile Developer · Flutter</div>
+          </div>
+        </div>
+        <nav class="nav-links">
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page">
+      <!-- HERO -->
+      <section id="about">
+        <div class="hero">
+          <div>
+            <div class="hero-highlight">
+              <div class="hero-highlight-dot"></div>
+              <span>Open to Mobile Developer roles</span>
+            </div>
+            <h1 class="hero-title">
+              I build <span>production-ready</span> mobile apps for iOS &
+              Android.
+            </h1>
+            <p class="hero-text">
+              I'm a mobile developer specializing in Flutter with iOS and
+              Android experience. I’ve shipped apps that integrate APIs,
+              Firebase, and platform-specific features like call tracking and
+              push notifications.
+            </p>
+
+            <div class="hero-tags">
+              <span class="tag">Flutter</span>
+              <span class="tag">Dart</span>
+              <span class="tag">Firebase</span>
+              <span class="tag">REST APIs</span>
+              <span class="tag">`Riverpod</span>
+              <span class="tag">`Github / Git</span>
+              <span class="tag">App Store / Play Store</span>
+            </div>
+
+            <div class="hero-cta">
+              <a href="#projects" class="btn-primary">
+                View my apps <span>↓</span>
+              </a>
+              <a
+                href="https://drive.google.com/file/d/1UWWw9GTO189m79wcwYW0gA9gAcpBc5BW/view?usp=drive_link"
+                target="_blank"
+                class="btn-ghost"
+              >
+                Download CV
+              </a>
+            </div>
+          </div>
+
+          <!-- Mobile device mockup -->
+          <div class="hero-device" aria-hidden="true">
+            <div class="hero-device-inner">
+              <div class="device-screen">
+                <div class="device-pill"></div>
+                <div class="device-row">
+                  <div class="device-card">
+                    <div class="device-card-title">
+                      Development of a Privacy-Aware Mobile App for Real-time
+                      Mobile Data Collection and Object Detection
+                    </div>
+                    <div style="font-size: 13px; color: #9ca3af">
+                      Real-time object detection with automated data capture.
+                    </div>
+                    <div class="device-chip-row">
+                      <span class="device-chip">Flutter</span>
+                      <span class="device-chip">Firebase</span>
+                    </div>
+                  </div>
+                  <div class="device-card">
+                    <div class="device-card-title">AntiFat Mobile</div>
+                    <div style="font-size: 13px; color: #9ca3af">
+                      Create meal plans and track your health.
+                    </div>
+                    <div class="device-chip-row">
+                      <span class="device-chip">REST APIs</span>
+                      <span class="device-chip">Riverpod</span>
+                      <span class="device-chip">Flutter</span>
+                      <span class="device-chip">Firebase</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="device-footer">
+                  <span>Deploy: iOS · Android</span>
+                  <span class="status-dot"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects">
+        <div class="section-label">Projects</div>
+        <div class="section-title">Mobile apps I’ve built</div>
+        <p class="section-subtitle">
+          These are real applications I’ve worked on end-to-end — from
+          architecture and UI all the way to debugging builds and publishing.
+        </p>
+
+        <div class="projects-grid">
+          <!-- APP 1 -->
+          <article class="project-card">
+            <div class="project-header">
+              <div>
+                <div class="project-title">
+                  Development of a Privacy-Aware Mobile App for Real-time Mobile
+                  Data Collection and Object Detection
+                </div>
+                <div class="project-type">Flutter · Android</div>
+              </div>
+              <div class="project-badge">Bachelor Project</div>
+            </div>
+            <div class="project-body">
+              This Flutter application integrates a YOLO model to detect and
+              automatically label objects in real time. Firebase handles
+              authentication and profile management, while users record object
+              samples directly through the camera. After capturing data, the app
+              compiles the labeled results and allows users to send the
+              collected dataset via email. The project supports building an
+              Egypt-specific object detection dataset using real-world user
+              contributions.
+            </div>
+            <div class="project-tech">
+              <span>Flutter</span>
+              <span>Dart</span>
+              <span>Firebase Auth</span>
+              <span>YOLO (TFLite)</span>
+              <span>Camera Plugin</span>
+              <span>Email Plugin</span>
+            </div>
+            <div class="project-meta">
+              <span
+                >Handled the entire development cycle independently, including
+                UI/UX, Flutter implementation, Firebase integration, YOLO object
+                detection setup, camera flows, and data collection
+                features.</span
+              >
+            </div>
+            <div class="project-links">
+              <a class="link-chip" href="#" id="demoTrigger">
+                <span>▶</span> Demo video
+              </a>
+
+              <!-- Video Modal -->
+              <div
+                id="demoModal"
+                class="video-modal-backdrop"
+                aria-hidden="true"
+              >
+                <div class="video-modal">
+                  <button class="video-modal-close" aria-label="Close video">
+                    ✕
+                  </button>
+                  <div class="video-modal-body">
+                    <video controls>
+                      <source src="demo.mp4" type="video/mp4" />
+                      Your browser does not support the video tag.
+                    </video>
+                  </div>
+                </div>
+              </div>
+
+              <a
+                class="link-chip"
+                href="https://github.com/saradiaa9/bachelor-application"
+                target="_blank"
+              >
+                <span>🧩</span> GitHub
+              </a>
+              <a class="link-chip" href="https://drive.google.com/file/d/1cCRPESgY13W0I-9gRpCV92p8HFogQB09/view?usp=drive_link" target="_blank">
+                <span>★</span> Thesis
+              </a>
+              <a class="link-chip" href="https://drive.google.com/file/d/1P7NC_BADPOjf4slsc6z93LCihiJrUm4l/view?usp=drive_link" target="_blank">
+                <span>★</span> Presentation
+              </a>
+            </div>
+          </article>
+
+          <!-- APP 2 -->
+          <article class="project-card">
+            <div class="project-header">
+              <div>
+                <div class="project-title">Call Duration App</div>
+                <div class="project-type">Flutter · Android</div>
+              </div>
+              <div class="project-badge">Learning & experiments</div>
+            </div>
+            <div class="project-body">
+              A Flutter application that listens to real-time phone call events
+              and tracks the duration of the most recent call. It features a
+              live timer with a circular progress indicator that updates
+              dynamically and adapts its colors based on elapsed time. Designed
+              specifically for Android and supports both debug and release
+              modes.
+            </div>
+            <div class="project-tech">
+              <span>Flutter</span>
+              <span>Dart</span>
+              <span>Call State API</span>
+              <span>Stream Listener</span>
+              <span>Material UI</span>
+            </div>
+            <div class="project-meta">
+              <span
+                >Handled all development tasks end-to-end: integrating Android’s
+                call state APIs, building the timer engine, designing the UI,
+                implementing dynamic progress indicators, and optimizing
+                behavior for release mode.</span
+              >
+            </div>
+            <div class="project-links">
+              <a
+                class="link-chip"
+                href="https://github.com/saradiaa9/call-duration-app"
+                target="_blank"
+              >
+                <span>🧩</span> GitHub
+              </a>
+              <a
+                class="link-chip"
+                href="https://github.com/saradiaa9/call-duration-app/blob/main/README.md"
+                target="_blank"
+              >
+                <span>📄</span> README
+              </a>
+              <a
+                class="link-chip"
+                href="https://drive.google.com/drive/folders/1BMLi5T2uNW_yhYhmm1OkICBpiMbBlbSM?usp=drive_link"
+                target="_blank"
+              >
+                <span>🖼</span> Screenshots
+              </a>
+            </div>
+          </article>
+
+          <!-- OPTIONAL: SIDE PROJECT -->
+          <article class="project-card">
+            <div class="project-header">
+              <div>
+                <div class="project-title">AntiFat Mobile</div>
+                <div class="project-type">Flutter · Android & iOS</div>
+              </div>
+              <div class="project-badge">Production App</div>
+            </div>
+            <div class="project-body">
+              AntiFat is a full mobile application built in Flutter that allows
+              users to customize their own meal plans, track their health
+              metrics, and manage daily food deliveries. The app calculates BMR
+              based on user-entered height, weight, age, and activity level,
+              then generates tailored nutritional recommendations. Users can
+              browse the company’s available services, build their preferred
+              meal subscription, and manage delivery preferences directly from
+              the app. AntiFat also includes a dynamic dashboard for monitoring
+              caloric needs and personal progress over time.
+            </div>
+            <div class="project-tech">
+              <span>Flutter</span>
+              <span>Dart</span>
+              <span>Notifications using Firebase Messaging</span>
+              <span>Hive</span>
+              <span>Secure Storage</span>
+              <span>REST APIs</span>
+              <span>Riverpod</span>
+              <span>GetIt</span>
+              <span>Google Maps</span>
+              <span>Firebase</span>
+            </div>
+            <div class="project-meta">
+              <span
+                >Sole developer responsible for the entire application while working at <strong>Gap Cloud</strong>. Designed
+                the UI, built the meal plan engine, push notifications, delivery
+                system logic, BMR calculation module, state management using
+                Riverpod, dependency injection with GetIt, Google Maps
+                integration, and full backend communication through REST
+                APIs.</span
+              >
+            </div>
+            <div class="project-links">
+              <!-- iOS App Store -->
+              <a
+                class="link-chip"
+                href="https://apps.apple.com/app/antifat-egypt/id6748353574"
+                target="_blank"
+              >
+                <span></span> iOS App Store
+              </a>
+
+              <!-- Google Play -->
+              <a
+                class="link-chip"
+                href="https://play.google.com/store/apps/details?id=com.gapcloud.antifat&pcampaignid=web_share"
+                target="_blank"
+              >
+                <span>🤖</span> Google Play
+              </a>
+              <a
+                class="link-chip"
+                href="https://drive.google.com/drive/folders/14cpm-CkAF-2NNb-d_sYlb3ZJFSqPM8I2?usp=drive_link"
+                target="_blank"
+            
+              >
+                <span>🖼</span> Screenshots
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills">
+        <div class="section-label">Skills</div>
+        <div class="section-title">Tech I work with</div>
+        <p class="section-subtitle">
+          I focus on building reliable Flutter applications with clean
+          architecture, predictable state management, and proper monitoring in
+          production.
+        </p>
+
+        <div class="skills-grid">
+          <!-- Languages & Frameworks -->
+          <div class="skills-card">
+            <div class="skills-card-title">Languages & Frameworks</div>
+            <div class="skills-list">
+              <span class="skills-pill">Dart</span>
+              <span class="skills-pill">Flutter</span>
+              <span class="skills-pill">Flutter Widgets & Layout</span>
+              <span class="skills-pill">REST / JSON APIs</span>
+            </div>
+          </div>
+
+          <!-- Mobile & Backend Services -->
+          <div class="skills-card">
+            <div class="skills-card-title">Mobile & Backend Services</div>
+            <div class="skills-list">
+              <span class="skills-pill">Firebase Core</span>
+              <span class="skills-pill">Firebase Auth</span>
+              <span class="skills-pill">Cloud Firestore</span>
+              <span class="skills-pill">Firebase Messaging (FCM)</span>
+              <span class="skills-pill">Push Notifications</span>
+              <span class="skills-pill">Hive & Secure Storage</span>
+              <span class="skills-pill">Google Maps & Location</span>
+            </div>
+          </div>
+
+          <!-- Tools & Workflow -->
+          <div class="skills-card">
+            <div class="skills-card-title">Tools & Workflow</div>
+            <div class="skills-list">
+              <span class="skills-pill">Android Studio</span>
+              <span class="skills-pill">VS Code</span>
+              <span class="skills-pill">Xcode</span>
+              <span class="skills-pill">CocoaPods</span>
+              <span class="skills-pill">Git & GitHub</span>
+              <span class="skills-pill">Postman / API testing</span>
+            </div>
+          </div>
+
+          <!-- Architecture & Practices -->
+          <div class="skills-card">
+            <div class="skills-card-title">Architecture & Practices</div>
+            <div class="skills-list">
+              <span class="skills-pill">Clean Architecture</span>
+              <span class="skills-pill">Riverpod (state management)</span>
+              <span class="skills-pill">GetIt (dependency injection)</span>
+              <span class="skills-pill">Form & Validation Logic</span>
+              <span class="skills-pill">API integration</span>
+              <span class="skills-pill">Debugging, Logs & Crashlytics</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact">
+        <div class="section-label">Contact</div>
+        <div class="section-title">Let’s build something</div>
+        <p class="section-subtitle">
+          Feel free to reach out about roles, freelance work, or collaborations.
+        </p>
+        <div class="contact-card">
+          <div>
+            <p class="contact-text">
+              You can contact me directly via email or LinkedIn.
+            </p>
+            <div class="contact-details">
+              <div><span>Email:</span> saradiaa9@gmail.com</div>
+              <div><span>Location:</span> Cairo, Egypt</div>
+              <div>
+                <span>LinkedIn:</span>
+                <a href="https://www.linkedin.com/in/sara-diaa-9aa7a9253/" target="_blank">linkedin.com/in/sara-diaa-9aa7a9253</a>
+              </div>
+              <div>
+                <span>GitHub:</span>
+                <a href="https://github.com/saradiaa9" target="_blank">github.com/saradiaa9</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <div class="footer">
+        © <span id="year"></span> Sarah Diaa · Mobile Developer
+      </div>
+    </main>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+
+    <script>
+      const demoTrigger = document.getElementById("demoTrigger");
+      const demoModal = document.getElementById("demoModal");
+      const demoClose = demoModal?.querySelector(".video-modal-close");
+
+      if (demoTrigger && demoModal && demoClose) {
+        demoTrigger.addEventListener("click", function (e) {
+          e.preventDefault();
+          demoModal.classList.add("is-open");
+        });
+
+        demoClose.addEventListener("click", function () {
+          demoModal.classList.remove("is-open");
+        });
+
+        // Close when clicking outside the modal
+        demoModal.addEventListener("click", function (e) {
+          if (e.target === demoModal) {
+            demoModal.classList.remove("is-open");
+          }
+        });
+
+        // ESC key closes modal
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape") {
+            demoModal.classList.remove("is-open");
+          }
+        });
+      }
+    </script>
+
+    <!-- Screenshot Gallery Modal -->
+    <div id="galleryModal" class="modal" style="display: none">
+      <div class="modal-content">
+        <span class="close" onclick="closeGallery()">&times;</span>
+
+        <img id="galleryImage" src="" alt="Screenshot" class="gallery-img" />
+
+        <div class="gallery-controls">
+          <button onclick="prevImage()">‹</button>
+          <button onclick="nextImage()">›</button>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const screenshots = [
+        "https://drive.google.com/file/d/1ZxOKeK71MTY0XF6RWaK19MfKPgxYvTUn/view?usp=drive_link",
+        "https://drive.google.com/file/d/1n2s1TXELRokwhnY6NbgpoWeG7r5HkI5S/view?usp=drive_link",
+        "https://drive.google.com/file/d/11sfQ8UaWXmZk9jfB7DC7cz53kRjg9pGt/view?usp=drive_link",
+        "https://drive.google.com/file/d/1I1mehLouU6YSigy2AJVVKYWmOF1q_Q9o/view?usp=drive_link",
+        "https://drive.google.com/file/d/17CR9R-yFKUr0WcWfkIafPg292ztBh8AY/view?usp=drive_link",
+      ];
+
+      let currentIndex = 0;
+
+      function openGallery() {
+        document.getElementById("galleryModal").style.display = "flex";
+        document.getElementById("galleryImage").src = screenshots[currentIndex];
+      }
+
+      function closeGallery() {
+        document.getElementById("galleryModal").style.display = "none";
+      }
+
+      function nextImage() {
+        currentIndex = (currentIndex + 1) % screenshots.length;
+        document.getElementById("galleryImage").src = screenshots[currentIndex];
+      }
+
+      function prevImage() {
+        currentIndex =
+          (currentIndex - 1 + screenshots.length) % screenshots.length;
+        document.getElementById("galleryImage").src = screenshots[currentIndex];
+      }
+    </script>
+
+    <!-- AntiFat Screenshot Gallery Modal -->
+    <div id="antifatGalleryModal" class="modal" style="display: none">
+      <div class="modal-content">
+        <span class="close" onclick="closeAntifatGallery()">&times;</span>
+
+        <img
+          id="antifatGalleryImage"
+          src=""
+          alt="AntiFat Screenshot"
+          class="gallery-img"
+        />
+
+        <div class="gallery-controls">
+          <button onclick="prevAntifatImage()">‹</button>
+          <button onclick="nextAntifatImage()">›</button>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // AntiFat screenshots list
+      const antifatScreenshots = [
+        "https://drive.google.com/file/d/1bBMInWKiM9eMqarvvnQpwYrgtGIf3t_k/view?usp=drive_link",
+        "https://drive.google.com/file/d/1nqBMIxQXMcaWlzcf8P8KbfgJE9TyBC-x/view?usp=drive_link",
+        "https://drive.google.com/file/d/1Huit2xrHlKqoUC6R7DZOTbdeiUywOkKz/view?usp=drive_link",
+        "https://drive.google.com/file/d/1BVLPQnQ0GAeP8Aa_fVlCRN6z45Ou5nUV/view?usp=drive_link",
+        "https://drive.google.com/file/d/1VbGIdg4m0UkrYX-kIst-pRXRt8ZZY6uT/view?usp=drive_link",
+        "https://drive.google.com/file/d/1eIexGzWC3Vdo6DyJuti9gG69cwOKh2Ej/view?usp=drive_link",
+        "https://drive.google.com/file/d/1yuLhi3Fn2BuF0on8MLPy79b4rWX7aovs/view?usp=drive_link",
+      ];
+
+      let antifatIndex = 0;
+
+      function openAntifatGallery() {
+        const modal = document.getElementById("antifatGalleryModal");
+        const img = document.getElementById("antifatGalleryImage");
+        antifatIndex = 0;
+        img.src = antifatScreenshots[antifatIndex];
+        modal.style.display = "flex";
+      }
+
+      function closeAntifatGallery() {
+        document.getElementById("antifatGalleryModal").style.display = "none";
+      }
+
+      function nextAntifatImage() {
+        antifatIndex = (antifatIndex + 1) % antifatScreenshots.length;
+        document.getElementById("antifatGalleryImage").src =
+          antifatScreenshots[antifatIndex];
+      }
+
+      function prevAntifatImage() {
+        antifatIndex =
+          (antifatIndex - 1 + antifatScreenshots.length) %
+          antifatScreenshots.length;
+        document.getElementById("antifatGalleryImage").src =
+          antifatScreenshots[antifatIndex];
+      }
+    </script>
+  </body>
+</html>
